@@ -5,7 +5,7 @@ It uses association-rule learning (Apriori algorithm) on the Online Retail II Ka
 
 Repository Layout
 .
-├── data/                  # Raw Kaggle CSV + cleaned transaction/catalogue data (git-ignored)
+├── data/                  # Raw Kaggle CSV + cleaned transaction/catalogue data (git-ignored) (Data set not included as it is 44MB, but Github supports up to 25MB uploads) 
 │   ├── raw/
 │   └── processed/
 ├── models/                # Trained Apriori rules (.parquet) + item map
